@@ -1,5 +1,4 @@
-
-
+welcome to DataGristle's wiki
 
 # First off, why DataGristle?
 
