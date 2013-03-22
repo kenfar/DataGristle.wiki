@@ -1,6 +1,6 @@
 Welcome to the DataGristle wiki!
 
-# ## ### First off, why DataGristle?
+# First off, why DataGristle?
 
 The answer is that the advent of easy access to vast volumes of data has changed the nature of data analysis.  Fifteen years ago I might get one new source of data to analyze every month.  Or every three months.   Now, I get them every few days.  But most of our tooling and methods are based on the prior circumstance.   So, we have ETL tools, for example, that simply take far too long to configure for new feeds, and are of little help in doing the initial analysis of the data.
 
