@@ -2,10 +2,24 @@ welcome to DataGristle's wiki
 
 # First off, why DataGristle?
 
-The answer is that the advent of easy access to vast volumes of data has changed the nature of data analysis.  Fifteen years ago I might get one new source of data to analyze every month.  Or every three months.   Now, I get them every few days.  But most of our tooling and methods are based on the prior circumstance.   So, we have ETL tools, for example, that simply take far too long to configure for new feeds, and are of little help in doing the initial analysis of the data.
+The answer is that the advent of easy access to vast volumes of data has changed the nature of data analysis.  Fifteen years ago I might get one new source of data to analyze every month.  Or every three months.   Now, I get them every few days.  But most of our tooling and methods are based on the prior circumstance.   So, we have ETL tools, for example, that simply take far too long to configure for new feeds, and are of little help in doing the initial analysis of the data.  
 
-What I wanted instead was something that could automate or at least quickly and easily perform some of the common analysis drudgery.
+What I wanted instead was something that could automate or at least quickly and easily perform some of the common analysis drudgery.  And ideally allow me to iteratively refine analysis and transformation and then smoothly transition that work into full automation.  It would probably never have the the feature set of a large ETL package, but then again it might build the prototype for one in a fraction of the time.
 
-And I wanted command-line utilities so that they could be easily used interactively at the command line, or embedded into scripts and then automated.
+For me this meant command-line utilities - which could be easily run interactively or embedded within shell scripts for automation.
 
 Oh, and I chose one night while laughing with my family about how my teenage sons didn't know the word 'gristle' - how in a house of vegetarians it's just not a common word.  And not surprisingly, it's not very common in software titles either.  Of course, it's got some baggage, but hey, it works as a metaphor.
+
+# Usage Scenarios
+
+* Operational Diagnostics 1 - a marketing sentiment analysis company used it for quickly discovering problems in spreadsheets sent to them by their customers.  The spreadsheets were often found to be subtly malformed, or had invalid values that could be difficult to find.  gristle_determinator was used to quickly sanity-check and find outliers.
+* Operational Diagnostics 2 - a large data warehousing team uses it whenever their bulk load process breaks on invalid data.  Their database's bulkloader does not provide much info in this kind of a case, so they use gristle_freaker to quickly size up the nature of the data in a few problematic columns, gristle_viewer to examine individual records, and gristle_determinator to sanity-check the file structure.   This has speed up the problem determination and resolution steps enormously.
+* Feed Analysis - a large data warehousing team uses it whenever they have new potential data sources to analyze.  The gristle_determinator quickly finds data quality issues, and identifies characteristics useful for data modeling.   On some large complex feeds, it can sometimes perform 8-20 hours of initial analysis in just five minutes.
+
+
+# What's Included
+
+* gristle_determinator
+* gristle_slicer
+* gristle_freaker
+* gristle_viewer
