@@ -20,6 +20,6 @@ Oh, and I chose one night while laughing with my family about how my teenage son
 # What's Included
 
 * gristle_determinator
-* gristle_slicer
+* [gristle_slicer](https://github.com/kenfar/DataGristle/wiki/gristle_slicer)
 * gristle_freaker
 * gristle_viewer
