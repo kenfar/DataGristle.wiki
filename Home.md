@@ -8,11 +8,11 @@ What I wanted instead was something that could automate or at least quickly and 
 
 For me this meant command-line utilities - which could be easily run interactively or embedded within shell scripts for automation.
 
-Oh, and I chose one night while laughing with my family about how my teenage sons didn't know the word 'gristle' - how in a house of vegetarians it's just not a common word.  And not surprisingly, it's not very common in software titles either.  Of course, it's got some baggage, but hey, it works as a metaphor.
+Oh, and I chose one night while laughing with my family about how my very literate teenage sons didn't know the word 'gristle' - because in a house of vegetarians it simply never comes up.  And not surprisingly, it's not very common in software titles either.  Of course, it's got some baggage, but hey, it's a cool word and works great as a metaphor.
 
 # Usage Scenarios
 
-* Operational Diagnostics 1 - a marketing sentiment analysis company used it for quickly discovering problems in spreadsheets sent to them by their customers.  The spreadsheets were often found to be subtly malformed, or had invalid values that could be difficult to find.  gristle_determinator was used to quickly sanity-check and find outliers.
+* Operational Diagnostics 1 - a marketing sentiment analysis company uses it for quickly discovering problems in spreadsheets sent to them by their customers.  The spreadsheets were often found to be subtly malformed, or had invalid values that could be difficult to find.  gristle_determinator was used to quickly sanity-check and find outliers.
 * Operational Diagnostics 2 - a large data warehousing team uses it whenever their bulk load process breaks on invalid data.  Their database's bulkloader does not provide much info in this kind of a case, so they use gristle_freaker to quickly size up the nature of the data in a few problematic columns, gristle_viewer to examine individual records, and gristle_determinator to sanity-check the file structure.   This has speed up the problem determination and resolution steps enormously.
 * Feed Analysis - a large data warehousing team uses it whenever they have new potential data sources to analyze.  The gristle_determinator quickly finds data quality issues, and identifies characteristics useful for data modeling.   On some large complex feeds, it can sometimes perform 8-20 hours of initial analysis in just five minutes.
 
