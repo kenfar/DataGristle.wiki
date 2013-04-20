@@ -23,3 +23,7 @@ Oh, and I chose one night while laughing with my family about how my very litera
 * [gristle_slicer](https://github.com/kenfar/DataGristle/wiki/gristle_slicer)
 * gristle_freaker
 * gristle_viewer
+
+# About the Code
+
+* Standards and Conventions 
