@@ -8,7 +8,7 @@ What I wanted instead was something that could automate or at least quickly and 
 
 For me this meant command-line utilities - which could be easily run interactively or embedded within shell scripts for automation.
 
-Oh, and I chose one night while laughing with my family about how my very literate teenage sons didn't know the word 'gristle' - because in a house of vegetarians it simply never comes up.  And not surprisingly, it's not very common in software titles either.  Of course, it's got some baggage, but hey, it's a cool word and works great as a metaphor.
+Oh, and I chose the name one night while laughing with my family about how my very literate teenage sons didn't know the word 'gristle' - because in a house of vegetarians it simply never comes up.  And not surprisingly, it's not very common in software titles either.  Of course, it's got some baggage, but hey, it's a cool word and works great as a metaphor.
 
 # Usage Scenarios
 
