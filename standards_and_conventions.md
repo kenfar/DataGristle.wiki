@@ -1,4 +1,4 @@
-# Argument and Options Handling
+## Argument and Options Handling
 
 ### Help
 
@@ -13,9 +13,9 @@
 
 * Most code uses optparse, but gradually everything is moving over to argparse.
 
-# Importing
+## Importing
 
-# Testing
+## Testing
 * Using pytest for unittesting
 * Using tox to simplify unittesting across multiple environments and Python versions (2.6 & 2.7)
  
