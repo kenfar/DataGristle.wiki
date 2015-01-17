@@ -21,6 +21,7 @@ Oh, and I chose the name one night while laughing with my family about how my ve
 
 * gristle_determinator - Analyses csv files and prints information about the file structure and each field within it.
 * [gristle_slicer](https://github.com/kenfar/DataGristle/wiki/gristle_slicer) - Selects rows and columns out of csv file.
+* [gristle_differ](https://github.com/kenfar/DataGristle/wiki/gristle_differ)
 * gristle_freaker - Creates frequency distributions of one or more columns of a csv file.
 * gristle_viewer - Displays a single record from a csv file organized in two columns, with labels to the left and values to the right.
 
