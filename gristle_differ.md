@@ -18,8 +18,8 @@ any duplicates based on this key (leaving 1 of any duplicate set behind).
 Comparisons of matching records can be limited to specific columns in two ways:
     - using --compare-cols to assume no cols will be compared other than these
       specifically identified.
-    - using --ignore-cols to assume all cols will be compared, and explicitely
-      idenitify those not to compare.
+    - using --ignore-cols to assume all cols will be compared, and explicitly
+      identify those not to compare.
 
 # Transformations:
 
@@ -51,7 +51,7 @@ The config file is intended to help with complex operations by allowing the user
 
 ## Example #1 - Simplest comparison
 
-    $ gristle_differ file0.dat file1.dat --key-cols '0, 2' --ignore_cols '19,22,33'
+    $ gristle_differ file0.dat file1.dat --key-cols 0 2 --ignore-cols 19 22 33
 
     Produces the following files:
        - file1.dat.insert
