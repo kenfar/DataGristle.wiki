@@ -4,7 +4,7 @@ The user can provide two types of criteria: inclusion and exclusion.  Inclusion 
 
 So, for example a typical and simple usage would be to get columns 0-5, 8,9, and 20-25 and 26-30 from the first and last 100 rows of a file.  This would be expressed like this:
 
-    $ gristle_slicer sample.csv -c 0:26 -C "5:8, 10:20" -r ":1000, 10001:20000, -1" -R 100:200
+    $ gristle_slicer -i sample.csv -c 0:26 -C "5:8, 10:20" -r ":1000, 10001:20000, -1" -R 100:200
 
 This expression first selects columns:
    * first includes (-c) a large range of columns (0 to 26)
