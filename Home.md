@@ -8,7 +8,7 @@ What I wanted instead was something that could automate or at least quickly and 
 
 For me this meant command-line utilities - which could be easily run interactively or embedded within shell scripts for automation.
 
-Oh, and I chose the name one night while laughing with my family about how my very literate teenage sons didn't know the word 'gristle' - because in a house of vegetarians it simply never comes up.  And not surprisingly, it's not very common in software titles either.  Of course, it's got some baggage, but hey, it's a cool word and works great as a metaphor.
+Oh, and I chose the name one night while laughing with my family about how my very literate teenage children didn't know the word 'gristle' - because in a house of vegetarians it simply never comes up.  And not surprisingly, it's not very common in software titles either.  Of course, it's got some baggage, but hey, it's a funny word and works great as a metaphor.
 
 # Usage Scenarios
 
@@ -19,11 +19,13 @@ Oh, and I chose the name one night while laughing with my family about how my ve
 
 # What's Included
 
-* gristle_profiler - Analyses csv files and prints information about the file structure and each field within it.
+* gristle_profiler - Analyzes csv files and prints information about the file structure and each field within it.
 * [gristle_slicer](https://github.com/kenfar/DataGristle/wiki/gristle_slicer) - Selects rows and columns out of csv file.
 * [gristle_differ](https://github.com/kenfar/DataGristle/wiki/gristle_differ)
 * gristle_freaker - Creates frequency distributions of one or more columns of a csv file.
 * gristle_viewer - Displays a single record from a csv file organized in two columns, with labels to the left and values to the right.
+* gristle_validator - Validates csv files using jsonschema
+* as well as some other minor tools
 
 # About the Code
 
