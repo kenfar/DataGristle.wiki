@@ -51,7 +51,7 @@ The config file is intended to help with complex operations by allowing the user
 
 ## Example #1 - Simplest comparison
 
-    $ gristle_differ file0.dat file1.dat --key-cols 0 2 --ignore-cols 19 22 33
+    $ gristle_differ -i file0.dat file1.dat --key-cols 0 2 --ignore-cols 19 22 33
 
     Produces the following files:
        - file1.dat.insert
@@ -62,7 +62,7 @@ The config file is intended to help with complex operations by allowing the user
 
 ## Example #2 - Complex Operation
 
-    $ gristle_differ file0.dat file1.dat --config-fn ./foo.yml  \
+    $ gristle_differ -i file0.dat file1.dat --config-fn ./foo.yml  \
         --variables batchid:919 --variables pkid:82304
 
     Produces the same output file names as example 1.
@@ -77,3 +77,5 @@ The config file is intended to help with complex operations by allowing the user
     that will get incremented and used for new rows in the insert, delete and
     chgnew files.
 
+# Further References:
+   * [Project Examples](https://github.com/kenfar/DataGristle/tree/master/examples/gristle_differ)
