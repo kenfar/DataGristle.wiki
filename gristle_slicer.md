@@ -14,4 +14,11 @@ Then selects rows:
    * first includes the first rows up to row 1000 (left-side of colon is blank), all rows from 10,001 to 20,000 and finally the last row
    * then from the above-selected list of rows it excludes rows 100 through 199 (based on row offsets of the original file).
 
-For more examples of this tool in action see this [posting](http://www.ken-far.com/2013/03/gristle-slicer-of-architects-chairs-and.html).
+Alternatively, one could use the field names from the file header rather than the numeric field positions:
+   * So, a simple example like: gristle_slicer -i sample.csv -c "0:26, 32, 45"
+   * Becomes:  gristle_slicer -i sample.csv -c "id:home_state, dept, lname"
+
+For more examples of this tool in action see:
+   * this [posting](http://www.ken-far.com/2013/03/gristle-slicer-of-architects-chairs-and.html)
+   * the [project examples](https://github.com/kenfar/DataGristle/tree/master/examples/gristle_slicer)
+
